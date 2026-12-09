@@ -29,3 +29,45 @@ for (const path of PREVIOUS) {
     expect((await request.get(path)).status()).toBe(200);
   });
 }
+
+test("the Chapter IX memory card appears with its cover", async ({ page }) => {
+  await page.goto("./");
+  const card = page.locator('.memory-card[href="anniversaries/nineyearanniversary/index.html"]');
+  await expect(card).toBeVisible();
+  await expect(card.locator("h3")).toHaveText("Chapter IX — Still Becoming Us");
+  await card.locator("img").scrollIntoViewIfNeeded();
+  await expect.poll(() => card.locator("img").evaluate((i) => i.complete && i.naturalWidth)).toBeGreaterThan(0);
+  await page.locator('[data-filter="anniversary"]').click();
+  await expect(page.locator(".memory-card")).toHaveCount(2);
+});
+
+test.describe("service worker", () => {
+  test.skip(({ browserName }) => browserName !== "chromium", "Offline emulation with service workers verified in Chromium.");
+
+  test("serves visited pages offline, falls back only for navigations, and never caches errors", async ({ page, context }) => {
+    await page.goto("./");
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await page.reload(); // now controlled
+    expect(await page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+    await page.goto("anniversaries/nineyearanniversary/index.html");
+    await page.waitForLoadState("networkidle");
+
+    // a 404 must not be cached
+    await page.evaluate(() => fetch("does-not-exist.png").catch(() => {}));
+    const cachedMissing = await page.evaluate(async () => !!(await caches.match("does-not-exist.png")));
+    expect(cachedMissing).toBe(false);
+
+    await context.setOffline(true);
+    await page.goto("anniversaries/nineyearanniversary/index.html");
+    await expect(page.locator("h1")).toContainText("Chapter IX");
+
+    // an unvisited page falls back to the archive homepage
+    await page.goto("poems/poem10012024.html");
+    await expect(page.locator(".brand")).toBeVisible();
+
+    // a non-navigation request is never answered with HTML
+    const imageType = await page.evaluate(() => fetch("images/not-cached.png").then((r) => r.headers.get("content-type")).catch(() => "network-error"));
+    expect(imageType).toBe("network-error");
+    await context.setOffline(false);
+  });
+});
