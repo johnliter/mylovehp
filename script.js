@@ -4,7 +4,8 @@ const FALLBACK_MEMORIES = [
   { id: "anniversary-7", title: "Seven Years Together", date: "2024-12-27", type: "anniversary", reason: "Anniversary", image: "images/sevenyears.jpg", path: "anniversaries/sevenyearanniversary/index.html", description: "A celebration of seven years of marriage." },
   { id: "valentines-2025", title: "Valentine's Day 2025", date: "2025-02-14", type: "holiday", reason: "Valentine's Day", image: "holidays/valentines/photos/vday.png", path: "holidays/valentines/index.html", description: "A Valentine's Day creation for Christina." },
   { id: "mothers-day-2025", title: "Mother's Day 2025", date: "2025-05-11", type: "holiday", reason: "Mother's Day", image: "images/mothersday.jpg", path: "mothersday/index.html", description: "A Mother's Day tribute made with love." },
-  { id: "birthday-32", title: "32nd Birthday", date: "2025-09-23", type: "birthday", reason: "Birthday", image: "images/32bday.png", path: "birthdays/thirtysecond/32bday.html", description: "Another year, another page created just for Christina." }
+  { id: "birthday-32", title: "32nd Birthday", date: "2025-09-23", type: "birthday", reason: "Birthday", image: "images/32bday.png", path: "birthdays/thirtysecond/32bday.html", description: "Another year, another page created just for Christina." },
+  { id: "anniversary-9", title: "Chapter IX — Still Becoming Us", date: "2026-12-27", type: "anniversary", reason: "Anniversary", image: "anniversaries/nineyearanniversary/assets/cover.webp", path: "anniversaries/nineyearanniversary/index.html", description: "Nine years of love, growth, and building a life together." }
 ];
 
 const FALLBACK_MILESTONES = [

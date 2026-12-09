@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-09-09",
+  "updated": "2026-12-27",
   "memories": [
     {
       "id": "birthday-31",
@@ -61,6 +61,16 @@
       "image": "images/32bday.png",
       "path": "birthdays/thirtysecond/32bday.html",
       "description": "Another year, another page created just for Christina."
+    },
+    {
+      "id": "anniversary-9",
+      "title": "Chapter IX — Still Becoming Us",
+      "date": "2026-12-27",
+      "type": "anniversary",
+      "reason": "Anniversary",
+      "image": "anniversaries/nineyearanniversary/assets/cover.webp",
+      "path": "anniversaries/nineyearanniversary/index.html",
+      "description": "Nine years of love, growth, and building a life together."
     }
   ]
 }
