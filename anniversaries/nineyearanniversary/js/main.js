@@ -97,7 +97,10 @@ function chapterRail() {
 /* ---------------------------------------------------------------- */
 const READ_KEY = "chapter-ix:letters-read";
 function loadRead() {
-  try { return new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]")); } catch { return new Set(); }
+  try {
+    const saved = JSON.parse(localStorage.getItem(READ_KEY) || "[]");
+    return new Set(Array.isArray(saved) ? saved.filter((id) => /^letter-[1-9]$/.test(id)) : []);
+  } catch { return new Set(); }
 }
 function saveRead(set) {
   try { localStorage.setItem(READ_KEY, JSON.stringify([...set])); } catch { /* private mode: fine */ }
@@ -178,6 +181,7 @@ function letters() {
   });
 
   updateProgress();
+  root.classList.add("letters-ready");
 }
 
 /* ---------------------------------------------------------------- */

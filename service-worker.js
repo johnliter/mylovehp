@@ -1,6 +1,6 @@
 // Our Story — offline support
 //
-// Strategy (v3):
+// Strategy (v4 — Chapter IX release):
 //  - Pages (navigations) and archive data (data/*.json): network first, so a
 //    newly published memory or page appears immediately; the cached copy is
 //    used only when offline.
@@ -9,7 +9,7 @@
 //  - Only successful, same-origin responses are cached.
 //  - The archive homepage is the offline fallback for page navigations only,
 //    never for images, scripts, or styles.
-const CACHE_NAME = "our-story-v3";
+const CACHE_NAME = "our-story-v4";
 const CORE = [
   "./",
   "./index.html",

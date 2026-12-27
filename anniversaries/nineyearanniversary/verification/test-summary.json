@@ -1,0 +1,191 @@
+{
+  "mission": "003",
+  "recordedAt": "2026-12-26T23:19:35.494692-06:00",
+  "branch": "feature/anniversary-2026",
+  "startingHead": "7b511d70b283d5c39393b52e2aecdd65bc3f5d0a",
+  "preservationBaseline": "835825f3f94be6a0457fd27de1f6d2867eaed248",
+  "browser": {
+    "playwright": "1.65.2",
+    "stats": {
+      "startTime": "2026-12-27T05:17:29.599Z",
+      "duration": 119988.74399999999,
+      "expected": 111,
+      "skipped": 3,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "perProject": {
+      "chromium": {
+        "passed": 38
+      },
+      "firefox": {
+        "passed": 35,
+        "skipped": 3
+      },
+      "mobile-chromium": {
+        "passed": 38
+      }
+    },
+    "skips": [
+      {
+        "project": "firefox",
+        "test": "release worker removes v3 cache and serves updated navigation and data",
+        "reason": [
+          "Service-worker lifecycle emulation is verified in desktop and mobile Chromium."
+        ]
+      },
+      {
+        "project": "firefox",
+        "test": "serves visited pages offline, falls back only for navigations, and never caches errors",
+        "reason": [
+          "Offline emulation with service workers verified in Chromium."
+        ]
+      },
+      {
+        "project": "firefox",
+        "test": "page when the enhancement script never runs",
+        "reason": [
+          "Playwright's Firefox crashes inside axe when a module route is aborted; fallback readability is covered separately."
+        ]
+      }
+    ],
+    "axeScansWithZeroViolations": 8
+  },
+  "unit": {
+    "passed": 7,
+    "failed": 0,
+    "artwork": 3,
+    "dates": 4
+  },
+  "preservation": {
+    "filesComparedByGitBlobHash": 19,
+    "allUnchanged": true,
+    "earlierExperiences": 6
+  },
+  "print": {
+    "format": "US Letter",
+    "pages": 2,
+    "tagged": true,
+    "all14ApprovedTextItemsPresent": true
+  },
+  "preview": "http://127.0.0.1:4173/mylovehp/anniversaries/nineyearanniversary/",
+  "serviceWorker": {
+    "cache": "our-story-v4",
+    "oldCacheEvictionVerified": true,
+    "networkFirstHtmlAndJsonVerified": true
+  },
+  "limitations": [
+    "WebKit could not launch: missing host libicu74/libxml2.",
+    "Firefox service-worker emulation and aborted-module axe scan skipped.",
+    "Owner acceptance pending."
+  ],
+  "sourceSHA256": {
+    "index.html": "743a629eb491817224d16240e92567a2514e967918861a9ed8a6f7950b12e359",
+    "styles.css": "2c46504acdd71a68ab4178e7087a1698c1f8652469836b3109eb9c6e9c785aaf",
+    "js/main.js": "c3b2fef0b4bcbb0b5924fb53bc84d4c4fa9c6d7faee14ca7176142355e777a16",
+    "verification/approved-copy.json": "e1df298e7ee55e5c101729e17fda6f46ae270935e3037c6393c96fbec4949b20"
+  },
+  "localArtifacts": [
+    {
+      "path": "verification/screenshots/anniversary-letter.pdf",
+      "bytes": 152397,
+      "sha256": "9cecbcb6ad68ce2610b5d68e879ab69447082e1eb73d8fb2fe3e14684133bc79"
+    },
+    {
+      "path": "verification/screenshots/desktop-began.png",
+      "bytes": 1369341,
+      "sha256": "60ec94b3e4cc5d835d65eee0d7328e6120abb7e68a9043eaefe5daab4a9ca33b"
+    },
+    {
+      "path": "verification/screenshots/desktop-built.png",
+      "bytes": 394594,
+      "sha256": "b18fedf10b843a7e0df6f571fe2dab11eb96330ad59f537b663e253d14e84228"
+    },
+    {
+      "path": "verification/screenshots/desktop-final-letter.png",
+      "bytes": 1013087,
+      "sha256": "a2e9280b12404c6be0dfb5152810da3f013eb4eac695fa054a51f12dced2270d"
+    },
+    {
+      "path": "verification/screenshots/desktop-full.png",
+      "bytes": 4963761,
+      "sha256": "8b2ec90914c6f39b882303d0050642782d9c16a626a592a01b5baaf8d2f1ca21"
+    },
+    {
+      "path": "verification/screenshots/desktop-letters.png",
+      "bytes": 506134,
+      "sha256": "80a4a07c32fd5f9dd67aa6321096c8d7ac787c35a7ff00b906d33d583af1b98f"
+    },
+    {
+      "path": "verification/screenshots/desktop-opening.png",
+      "bytes": 1315645,
+      "sha256": "d037badce9fcec726cf4923d029bec86e04e97602b4daea1a655935006ecaa3d"
+    },
+    {
+      "path": "verification/screenshots/desktop-reader.png",
+      "bytes": 280501,
+      "sha256": "081dcebf0c025125beb82932427d8007c25d8341d2fc3cf50d59522eb3f5e057"
+    },
+    {
+      "path": "verification/screenshots/desktop-seasons.png",
+      "bytes": 434232,
+      "sha256": "b039e84e1d65e62545e7974267f2a7b40791236c091d24e4eb7a1a0561105566"
+    },
+    {
+      "path": "verification/screenshots/desktop-unfinished.png",
+      "bytes": 2293367,
+      "sha256": "5b7de522dfb7b8a8ca4d61c24f101519d5e2535e8c1948328fb9b4f5e722d75c"
+    },
+    {
+      "path": "verification/screenshots/mobile-began.png",
+      "bytes": 319222,
+      "sha256": "aad810b1c46a288c2bca00919d0de26a212cab96e306b0043380941f8c4015b2"
+    },
+    {
+      "path": "verification/screenshots/mobile-built.png",
+      "bytes": 232209,
+      "sha256": "ef06e2bd94b9aad3ee6955cbd78470be6d9969912b950287a5c835003e538920"
+    },
+    {
+      "path": "verification/screenshots/mobile-final-letter.png",
+      "bytes": 705723,
+      "sha256": "21e679ce0fc8dece676be6b4acc89f3dd0fefef5d3253cbaaeac4010c50201a9"
+    },
+    {
+      "path": "verification/screenshots/mobile-full.png",
+      "bytes": 2092042,
+      "sha256": "f48c5d5f7d5c1266a559a63db83b8f917b83ec5cd8a3ed84ddcbea86ad40f11b"
+    },
+    {
+      "path": "verification/screenshots/mobile-letters.png",
+      "bytes": 217080,
+      "sha256": "fcdb555d49c2cff9875a86b2f6913c354f39d3d711bba7fe364227709cbbdb41"
+    },
+    {
+      "path": "verification/screenshots/mobile-opening.png",
+      "bytes": 353169,
+      "sha256": "8b55c6483e2e44f5abd4b01aaa6fdda78e93bf6a690b1147357f91fd9d108fcf"
+    },
+    {
+      "path": "verification/screenshots/mobile-reader.png",
+      "bytes": 169395,
+      "sha256": "5af5925abbd3455c75ffa41bd42aa4a331fd69f9e85634faa9dbeb06806b8287"
+    },
+    {
+      "path": "verification/screenshots/mobile-seasons.png",
+      "bytes": 368389,
+      "sha256": "5e5b06d02226f804dab369fd2f6f6eba08a9c4a7dda700a2b8b8cad40279f5e2"
+    },
+    {
+      "path": "verification/screenshots/mobile-unfinished.png",
+      "bytes": 1017865,
+      "sha256": "8ccb7ab9a3a680b0b29a0a990aa0ad2692075d32b5d1ae0bf9220df6fa4dcba2"
+    },
+    {
+      "path": "verification/screenshots/print-letter.png",
+      "bytes": 131535,
+      "sha256": "5425b6e1bb3fb6214372d749c6f2668e433c157982c1b8a2597a5268bf4c99a8"
+    }
+  ],
+  "published": false
+}

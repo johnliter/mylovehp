@@ -410,18 +410,18 @@ h2 { font-size: var(--step-3); letter-spacing: -.01em; }
 }
 
 /* Enhanced: letters become an index that opens each letter in a reader */
-.js .letter article { padding: 0; }
-.js .letter-body { display: none; }
-.js .letter h3 { font-size: inherit; font-style: normal; }
-.js .letter-open {
+.js.letters-ready .letters .letter article { padding: 0; }
+.js.letters-ready .letters .letter-body { display: none; }
+.js.letters-ready .letters .letter h3 { font-size: inherit; font-style: normal; }
+.js.letters-ready .letters .letter-open {
   all: unset; box-sizing: border-box; cursor: pointer;
   display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 1rem; width: 100%;
   font: italic 500 var(--step-2)/1.1 var(--display); color: var(--parchment);
 }
-.js .letter-head { padding: 1.35rem .25rem; transition: background .35s; }
-.js .letter-head:hover { background: rgba(200, 169, 119, .06); }
-.js .letter-open:focus-visible { outline: none; }
-.js .letter-head:has(.letter-open:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
+.js.letters-ready .letters .letter-head { padding: 1.35rem .25rem; transition: background .35s; }
+.js.letters-ready .letters .letter-head:hover { background: rgba(200, 169, 119, .06); }
+.js.letters-ready .letters .letter-open:focus-visible { outline: none; }
+.js.letters-ready .letters .letter-head:has(.letter-open:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
 .letter-open-hint {
   font: 500 var(--step--1)/1 var(--text); font-style: normal; letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
   white-space: nowrap;

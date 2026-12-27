@@ -90,7 +90,7 @@ test.describe("Chapter IX", () => {
     await page.keyboard.press("Enter");
     const dialog = page.locator("dialog[data-reader]");
     await expect(dialog).toBeVisible();
-    await expect(dialog.locator("#reader-title")).toHaveText("Your strength");
+    await expect(dialog.locator("#reader-title")).toHaveText("The Woman I Married");
     const focusInside = await page.evaluate(() => document.querySelector("dialog[data-reader]").contains(document.activeElement));
     expect(focusInside).toBe(true);
 
@@ -107,7 +107,7 @@ test.describe("Chapter IX", () => {
     await dialog.locator("[data-reader-close]").focus();
 
     await page.keyboard.press("ArrowRight");
-    await expect(dialog.locator("#reader-title")).toHaveText("Your heart");
+    await expect(dialog.locator("#reader-title")).toHaveText("The Beauty of Your Heart");
     await expect(dialog.locator("[data-reader-count]")).toHaveText("2 of 9");
     await page.keyboard.press("Escape");
     await expect(dialog).toBeHidden();
@@ -119,9 +119,9 @@ test.describe("Chapter IX", () => {
     await page.goto(PAGE);
     const dialog = page.locator("dialog[data-reader]");
     await page.locator("#letter-9 .letter-open").click();
-    await expect(dialog.locator("#reader-title")).toHaveText("The future we keep building");
+    await expect(dialog.locator("#reader-title")).toHaveText("I Still Choose You");
     await dialog.locator("[data-reader-step='1']").click();
-    await expect(dialog.locator("#reader-title")).toHaveText("Your strength"); // wraps around
+    await expect(dialog.locator("#reader-title")).toHaveText("The Woman I Married"); // wraps around
     await dialog.locator("[data-reader-close]").click();
     await expect(dialog).toBeHidden();
     await page.locator("#letter-3 .letter-open").click();
@@ -207,7 +207,7 @@ test.describe("Accessibility (axe-core)", () => {
   });
 
   test("page when the enhancement script never runs", async ({ page, browserName }) => {
-    test.skip(browserName === "firefox", "Playwright's Firefox crashes inside axe when a module route is aborted; a standalone Firefox axe run of this state reported 0 violations (see MISSION-001-REPORT).");
+    test.skip(browserName === "firefox", "Playwright's Firefox crashes inside axe when a module route is aborted; fallback readability is covered separately.");
     // axe needs JavaScript itself, so simulate "no enhancement" by blocking the module:
     // this also proves the inline safety timer restores the readable layout.
     await page.route("**/js/main.js", (route) => route.abort());
