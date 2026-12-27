@@ -1,0 +1,4 @@
+# Development-only test tooling (never deployed content)
+tests/node_modules/
+tests/test-results/
+tests/playwright-report/

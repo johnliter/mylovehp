@@ -1,0 +1,20 @@
+{
+  "name": "mylovehp-tests",
+  "version": "1.0.0",
+  "description": "Development-only tests for the Our Story archive. Not deployed.",
+  "scripts": {
+    "test": "node --test unit/ && playwright test",
+    "test:unit": "node --test unit/",
+    "test:e2e": "playwright test",
+    "art": "node tools/render-art.mjs",
+    "serve": "node server.mjs"
+  },
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "lighthouse": "^13.7.0"
+  },
+  "private": true
+}
